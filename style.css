@@ -1,0 +1,33 @@
+/* style.css */
+.stApp {
+    background: linear-gradient(135deg, #1e1e2f 0%, #111119 100%);
+}
+
+.app-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s ease;
+    backdrop-filter: blur(10px);
+    margin-bottom: 20px;
+}
+
+.app-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid #4CAF50;
+}
+
+.app-icon {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+/* Tarjeta especial para la IA */
+.ia-card {
+    background: rgba(100, 150, 255, 0.1); /* Un tono más azulado */
+    border: 1px solid rgba(100, 150, 255, 0.4);
+    box-shadow: 0 0 15px rgba(100, 150, 255, 0.2);
+}
